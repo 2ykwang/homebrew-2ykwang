@@ -1,6 +1,8 @@
 class ZshAside < Formula
   desc "Ask AI questions and get command suggestions at the zsh prompt"
   homepage "https://github.com/2ykwang/zsh-aside"
+  url "https://github.com/2ykwang/zsh-aside/archive/refs/tags/v0.1.0.tar.gz"
+  sha256 "06e7726f4ae6548bde5e650abe8cb67458fde970db13525cad416bb7893437b3"
   head "https://github.com/2ykwang/zsh-aside.git", branch: "main"
 
   depends_on "jq"
