@@ -5,9 +5,12 @@ class ZshAside < Formula
   homepage "https://github.com/2ykwang/zsh-aside"
 
   stable do
-    version "0.1.0"
+    version "0.2.0"
     checksums = {
-      "source" => "06e7726f4ae6548bde5e650abe8cb67458fde970db13525cad416bb7893437b3",
+      "aarch64-apple-darwin" => "dde45f1bc5cdcd1d08867c64e3d2bc3f1eee1be8193d3f528d9cf7936f2ab962",
+      "x86_64-apple-darwin" => "7f027691249d0ca3fc8b36ee624a3d7c49aaaf6d230b7e258dfe9264d5a5b1aa",
+      "aarch64-unknown-linux-gnu" => "d5101753aedac0b9f6fc51c7faf91c6ad27100574d31cd87aefd9d96c2d0e5d5",
+      "x86_64-unknown-linux-gnu" => "bb493a9e0955abdde9f58033ef911eb2d7fdc55d7c0b084334162b98a605a1b3",
     }
 
     if version == SHELL_ONLY_VERSION
