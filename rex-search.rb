@@ -4,10 +4,10 @@ class RexSearch < Formula
   license "MIT"
 
   stable do
-    version "0.0.0"
+    version "0.1.0"
     checksums = {
-      "aarch64-apple-darwin" => "0000000000000000000000000000000000000000000000000000000000000000",
-      "x86_64-apple-darwin"  => "0000000000000000000000000000000000000000000000000000000000000000",
+      "aarch64-apple-darwin" => "111f1f10d4e01749cc18f0cf7413a2baa9878136c72fbdbc9e0ae361a3168d95",
+      "x86_64-apple-darwin"  => "5f3e4f3e2dd20b78450d42cebe4e775e74c2382d07157cd835a4ceeaed921b4e",
     }
 
     target = "#{on_arch_conditional(arm: "aarch64", intel: "x86_64")}-apple-darwin"
