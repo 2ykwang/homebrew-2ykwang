@@ -1,5 +1,5 @@
 class RexSearch < Formula
-  desc "Search every Rex pane by what's on its screen"
+  desc "Search all your local Rex sessions and jump to a matching pane"
   homepage "https://github.com/2ykwang/rex-search"
   license "MIT"
 
