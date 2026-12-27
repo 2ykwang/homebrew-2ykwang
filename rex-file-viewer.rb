@@ -4,12 +4,12 @@ class RexFileViewer < Formula
   license "MIT"
 
   stable do
-    version "0.1.1"
+    version "0.1.2"
     checksums = {
-      "aarch64-apple-darwin"       => "78ac9c353b2acf82ded0ba070decc4971396872ef34d6db0a96cab24303e22c1",
-      "x86_64-apple-darwin"        => "326ea8136c389f2b137474d744ce76d480e6e8070ca9dc126d7a77a7810049ce",
-      "aarch64-unknown-linux-musl" => "1d5651abd27a11e260593fb0a116340dadc18e323b408f78a1de7e9c598d7d4a",
-      "x86_64-unknown-linux-musl"  => "ac4cc0697a636252449bd180f6cbb3a9b1fdeba86cdc306b0831a09d398fca0a",
+      "aarch64-apple-darwin"       => "6544ab83e80ff2c9536269b63a177f648c206efbbe095456225e3e92f4477cf7",
+      "x86_64-apple-darwin"        => "4877f7e7e17dfa72c2f21bb0392dc90da418a78d3fbb36e467fd3340d6e9be79",
+      "aarch64-unknown-linux-musl" => "41626b32251d4be225202e343324c084452bc90961eb0f3683213c87c3cba961",
+      "x86_64-unknown-linux-musl"  => "f461c2e8f1a5c048cbbdbb19982084aff20ecbf631f0a0f71c9ee95b25e2a2ae",
     }
 
     cpu = on_arch_conditional(arm: "aarch64", intel: "x86_64")
