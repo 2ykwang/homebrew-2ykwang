@@ -4,10 +4,10 @@ class RexSearch < Formula
   license "MIT"
 
   stable do
-    version "0.1.0"
+    version "0.2.0"
     checksums = {
-      "aarch64-apple-darwin" => "111f1f10d4e01749cc18f0cf7413a2baa9878136c72fbdbc9e0ae361a3168d95",
-      "x86_64-apple-darwin"  => "5f3e4f3e2dd20b78450d42cebe4e775e74c2382d07157cd835a4ceeaed921b4e",
+      "aarch64-apple-darwin" => "4690cd7033d402a08683c9d56a592faba28f060f6daa4aef0f32b4ba8795da4b",
+      "x86_64-apple-darwin"  => "77d7c1531a675d6c7c2a7fe753f34012d2c7a0c9e0ca7195c8443d74afe076cf",
     }
 
     target = "#{on_arch_conditional(arm: "aarch64", intel: "x86_64")}-apple-darwin"
