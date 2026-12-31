@@ -10,9 +10,14 @@ class RexSearch < Formula
       "x86_64-apple-darwin"  => "77d7c1531a675d6c7c2a7fe753f34012d2c7a0c9e0ca7195c8443d74afe076cf",
     }
 
-    target = "#{on_arch_conditional(arm: "aarch64", intel: "x86_64")}-apple-darwin"
-    url "https://github.com/2ykwang/rex-search/releases/download/v#{version}/rex-search-#{target}.tar.gz"
-    sha256 checksums.fetch(target)
+    on_arm do
+      url "https://github.com/2ykwang/rex-search/releases/download/v#{version}/rex-search-aarch64-apple-darwin.tar.gz"
+      sha256 checksums.fetch("aarch64-apple-darwin")
+    end
+    on_intel do
+      url "https://github.com/2ykwang/rex-search/releases/download/v#{version}/rex-search-x86_64-apple-darwin.tar.gz"
+      sha256 checksums.fetch("x86_64-apple-darwin")
+    end
   end
 
   head do

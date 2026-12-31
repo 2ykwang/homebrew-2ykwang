@@ -12,11 +12,26 @@ class RexFileViewer < Formula
       "x86_64-unknown-linux-musl"  => "f461c2e8f1a5c048cbbdbb19982084aff20ecbf631f0a0f71c9ee95b25e2a2ae",
     }
 
-    cpu = on_arch_conditional(arm: "aarch64", intel: "x86_64")
-    platform = on_system_conditional(macos: "apple-darwin", linux: "unknown-linux-musl")
-    target = "#{cpu}-#{platform}"
-    url "https://github.com/2ykwang/rex-file-viewer/releases/download/v#{version}/rex-file-viewer-#{target}.tar.gz"
-    sha256 checksums.fetch(target)
+    on_macos do
+      on_arm do
+        url "https://github.com/2ykwang/rex-file-viewer/releases/download/v#{version}/rex-file-viewer-aarch64-apple-darwin.tar.gz"
+        sha256 checksums.fetch("aarch64-apple-darwin")
+      end
+      on_intel do
+        url "https://github.com/2ykwang/rex-file-viewer/releases/download/v#{version}/rex-file-viewer-x86_64-apple-darwin.tar.gz"
+        sha256 checksums.fetch("x86_64-apple-darwin")
+      end
+    end
+    on_linux do
+      on_arm do
+        url "https://github.com/2ykwang/rex-file-viewer/releases/download/v#{version}/rex-file-viewer-aarch64-unknown-linux-musl.tar.gz"
+        sha256 checksums.fetch("aarch64-unknown-linux-musl")
+      end
+      on_intel do
+        url "https://github.com/2ykwang/rex-file-viewer/releases/download/v#{version}/rex-file-viewer-x86_64-unknown-linux-musl.tar.gz"
+        sha256 checksums.fetch("x86_64-unknown-linux-musl")
+      end
+    end
   end
 
   head do
